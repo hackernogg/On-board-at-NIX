@@ -1,0 +1,9 @@
+//VS code
+ES7+, JavaScript and TypeScript Nightly, Tailwind CSS IntelliSense
+
+//Create next.js project
+npx create-next-app@latest
+
+//start
+npm run dev
+
